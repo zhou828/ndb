@@ -1,0 +1,17 @@
+node_modules/
+server/node_modules/
+dist/
+.vite/
+.git/
+.gitignore
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log
+npm-error.log
+.env.local
+.env.*.local

@@ -1,0 +1,22 @@
+# 依赖
+node_modules/
+server/node_modules/
+
+# 构建产物
+dist/
+
+# Vite 缓存
+.vite/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 用户配置和数据
+server/config/config.yaml
+server/img/
+
+# 编辑器
+.vscode/
+.idea/
